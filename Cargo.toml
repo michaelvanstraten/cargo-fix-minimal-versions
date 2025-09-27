@@ -9,6 +9,9 @@ edition = "2021"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-cargo = "0.77.0"
+# cargo = { git = "https://github.com/rust-lang/cargo.git", rev = "9e6288efe0" }
+# cargo-util = { git = "https://github.com/rust-lang/cargo.git", rev = "9e6288efe0" }
+cargo = { path = "../cargo/"}
+cargo-util = { path = "../cargo/crates/cargo-util/"}
 clap = "4.5.1"
 semver = "1.0.22"
